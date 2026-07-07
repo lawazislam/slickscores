@@ -1,0 +1,1155 @@
+[
+ {
+  "name": "The Last of Us",
+  "released": "2013-06-14",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Joel and Ellie cross a post-apocalyptic America in a story of loss, survival, and the bond between two survivors.",
+  "id": "fb-1",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "The Last of Us Part II",
+  "released": "2020-06-19",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Ellie's pursuit of justice questions the price of revenge.",
+  "id": "fb-2",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "God of War (2018)",
+  "released": "2018-04-20",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Kratos and Atreus journey through the Norse realms.",
+  "id": "fb-3",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "God of War Ragnarok",
+  "released": "2022-11-09",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Fimbulwinter closes in as father and son face Ragnarok.",
+  "id": "fb-4",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Red Dead Redemption 2",
+  "released": "2018-10-26",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Arthur Morgan rides with the Van der Linde gang across a vanishing frontier.",
+  "id": "fb-5",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Red Dead Redemption",
+  "released": "2010-05-18",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "John Marston hunts his old gang across the dying West.",
+  "id": "fb-6",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Marvel's Spider-Man",
+  "released": "2018-09-07",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Peter Parker swings through a living New York against Mister Negative.",
+  "id": "fb-7",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Marvel's Spider-Man 2",
+  "released": "2023-10-20",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Peter and Miles face Kraven and the symbiote.",
+  "id": "fb-8",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Marvel's Spider-Man: Miles Morales",
+  "released": "2020-11-12",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Miles defends Harlem with bioelectric venom powers.",
+  "id": "fb-9",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Ghost of Tsushima",
+  "released": "2020-07-17",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Jin Sakai defends Tsushima against the Mongol invasion, torn between honor and pragmatism.",
+  "id": "fb-10",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Horizon Zero Dawn",
+  "released": "2017-02-28",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Aloy hunts robotic megafauna in a lush post-apocalyptic world.",
+  "id": "fb-11",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Horizon Forbidden West",
+  "released": "2022-02-18",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Aloy ventures west to stop a mysterious blight.",
+  "id": "fb-12",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Bloodborne",
+  "released": "2015-03-24",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "A hunter stalks beasts through the gothic nightmare of Yharnam.",
+  "id": "fb-13",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Uncharted 4: A Thief's End",
+  "released": "2016-05-10",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Nathan Drake's final treasure hunt for Libertalia.",
+  "id": "fb-14",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Uncharted: The Lost Legacy",
+  "released": "2017-08-22",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Chloe Frazer and Nadine Ross chase the Tusk of Ganesh.",
+  "id": "fb-15",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Uncharted 2: Among Thieves",
+  "released": "2009-10-13",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Drake races for the Cintamani Stone and Shambhala.",
+  "id": "fb-16",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Uncharted 3: Drake's Deception",
+  "released": "2011-11-01",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Drake crosses the Rub' al Khali for the Atlantis of the Sands.",
+  "id": "fb-17",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Until Dawn",
+  "released": "2015-08-25",
+  "genres": [
+   "Adventure",
+   "Horror"
+  ],
+  "description": "Eight friends, one mountain, and choices that decide who survives.",
+  "id": "fb-18",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Days Gone",
+  "released": "2019-04-26",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Deacon St. John rides a broken Oregon overrun by Freakers.",
+  "id": "fb-19",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Death Stranding",
+  "released": "2019-11-08",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Sam Bridges reconnects a fractured America carrying precious cargo.",
+  "id": "fb-20",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Detroit: Become Human",
+  "released": "2018-05-25",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "Three androids awaken in a Detroit on the edge of revolution.",
+  "id": "fb-21",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Heavy Rain",
+  "released": "2010-02-23",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "Four lives entangle in the hunt for the Origami Killer.",
+  "id": "fb-22",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Beyond: Two Souls",
+  "released": "2013-10-08",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "Jodie Holmes lives tethered to an unseen entity.",
+  "id": "fb-23",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Shadow of the Colossus",
+  "released": "2018-02-06",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "A wanderer fells sixteen colossi to revive a lost love.",
+  "id": "fb-24",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "The Witcher 3: Wild Hunt",
+  "released": "2015-05-19",
+  "genres": [
+   "RPG"
+  ],
+  "description": "Geralt of Rivia hunts the Wild Hunt across war-torn lands.",
+  "id": "fb-25",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Elden Ring",
+  "released": "2022-02-25",
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "description": "A Tarnished seeks the shattered Elden Ring across the Lands Between.",
+  "id": "fb-26",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Dark Souls III",
+  "released": "2016-04-12",
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "description": "An Unkindled rises against the Lords of Cinder.",
+  "id": "fb-27",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Sekiro: Shadows Die Twice",
+  "released": "2019-03-22",
+  "genres": [
+   "Action"
+  ],
+  "description": "A shinobi wields resurrection against Sengoku-era horrors.",
+  "id": "fb-28",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Demon's Souls",
+  "released": "2020-11-12",
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "description": "The Boletaria remake that rebuilt the genre's origin.",
+  "id": "fb-29",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Final Fantasy VII Remake",
+  "released": "2020-04-10",
+  "genres": [
+   "RPG"
+  ],
+  "description": "Cloud and Avalanche fight Shinra in a reimagined Midgar.",
+  "id": "fb-30",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Final Fantasy VII Rebirth",
+  "released": "2024-02-29",
+  "genres": [
+   "RPG"
+  ],
+  "description": "The journey beyond Midgar into a vast open world.",
+  "id": "fb-31",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Final Fantasy XVI",
+  "released": "2023-06-22",
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "description": "Clive Rosfield's revenge across a Valisthea at war over Mothercrystals.",
+  "id": "fb-32",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Final Fantasy XV",
+  "released": "2016-11-29",
+  "genres": [
+   "RPG"
+  ],
+  "description": "Prince Noctis road-trips to reclaim his throne.",
+  "id": "fb-33",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Persona 5 Royal",
+  "released": "2019-10-31",
+  "genres": [
+   "RPG"
+  ],
+  "description": "The Phantom Thieves steal corrupt hearts in Tokyo.",
+  "id": "fb-34",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Persona 4 Golden",
+  "released": "2012-06-14",
+  "genres": [
+   "RPG"
+  ],
+  "description": "A rural murder mystery solved inside the TV world.",
+  "id": "fb-35",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "NieR: Automata",
+  "released": "2017-02-23",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Androids 2B and 9S fight for a humanity long gone.",
+  "id": "fb-36",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Control",
+  "released": "2019-08-27",
+  "genres": [
+   "Action",
+   "Shooter"
+  ],
+  "description": "Jesse Faden takes command of the shifting Oldest House.",
+  "id": "fb-37",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Returnal",
+  "released": "2021-04-30",
+  "genres": [
+   "Action",
+   "Shooter"
+  ],
+  "description": "Selene relives a hostile alien planet in an endless loop.",
+  "id": "fb-38",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Ratchet & Clank: Rift Apart",
+  "released": "2021-06-11",
+  "genres": [
+   "Action",
+   "Platformer"
+  ],
+  "description": "Dimension-hopping chaos with Rivet and Clank.",
+  "id": "fb-39",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Ratchet & Clank",
+  "released": "2016-04-12",
+  "genres": [
+   "Action",
+   "Platformer"
+  ],
+  "description": "The Lombax origin story, rebuilt.",
+  "id": "fb-40",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Sackboy: A Big Adventure",
+  "released": "2020-11-12",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "Sackboy leaps through Craftworld to stop Vex.",
+  "id": "fb-41",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "LittleBigPlanet 3",
+  "released": "2014-11-18",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "Sackboy and friends craft their way through Bunkum.",
+  "id": "fb-42",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Astro Bot",
+  "released": "2024-09-06",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "Astro rescues his crew across wildly inventive galaxies.",
+  "id": "fb-43",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Astro's Playroom",
+  "released": "2020-11-12",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "A love letter to PlayStation built into every DualSense.",
+  "id": "fb-44",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Gran Turismo 7",
+  "released": "2022-03-04",
+  "genres": [
+   "Racing"
+  ],
+  "description": "The real driving simulator returns with 400+ cars.",
+  "id": "fb-45",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Gran Turismo Sport",
+  "released": "2017-10-17",
+  "genres": [
+   "Racing"
+  ],
+  "description": "FIA-certified online racing.",
+  "id": "fb-46",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Driveclub",
+  "released": "2014-10-07",
+  "genres": [
+   "Racing"
+  ],
+  "description": "Club-based racing through dynamic weather.",
+  "id": "fb-47",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "inFAMOUS Second Son",
+  "released": "2014-03-21",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Delsin Rowe absorbs powers in an occupied Seattle.",
+  "id": "fb-48",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "inFAMOUS First Light",
+  "released": "2014-08-26",
+  "genres": [
+   "Action"
+  ],
+  "description": "Fetch's neon-lit prequel.",
+  "id": "fb-49",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Ghostwire: Tokyo",
+  "released": "2022-03-25",
+  "genres": [
+   "Action"
+  ],
+  "description": "A spirit-swept Tokyo emptied of people.",
+  "id": "fb-50",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Bloodstained: Ritual of the Night",
+  "released": "2019-06-18",
+  "genres": [
+   "Platformer",
+   "RPG"
+  ],
+  "description": "Gothic castle-crawling from Castlevania's creator.",
+  "id": "fb-51",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Hollow Knight",
+  "released": "2017-02-24",
+  "genres": [
+   "Platformer",
+   "Adventure"
+  ],
+  "description": "A tiny knight descends into the ruined kingdom of Hallownest.",
+  "id": "fb-52",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Hades",
+  "released": "2020-09-17",
+  "genres": [
+   "Action",
+   "Roguelike"
+  ],
+  "description": "Zagreus fights out of the Greek underworld, one run at a time.",
+  "id": "fb-53",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Stray",
+  "released": "2022-07-19",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "A stray cat navigates a walled cybercity.",
+  "id": "fb-54",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Journey",
+  "released": "2012-03-13",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "A wordless pilgrimage to a distant mountain.",
+  "id": "fb-55",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Flower",
+  "released": "2009-02-12",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "Petals on the wind restore color to the world.",
+  "id": "fb-56",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "The Last Guardian",
+  "released": "2016-12-06",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "A boy and the great beast Trico escape a ruined valley.",
+  "id": "fb-57",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Ico",
+  "released": "2001-09-24",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "A horned boy and a princess flee a cursed castle hand in hand.",
+  "id": "fb-58",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Resident Evil 4 (2023)",
+  "released": "2023-03-24",
+  "genres": [
+   "Horror",
+   "Action"
+  ],
+  "description": "Leon Kennedy's rescue mission in rural Spain, remade.",
+  "id": "fb-59",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Resident Evil Village",
+  "released": "2021-05-07",
+  "genres": [
+   "Horror",
+   "Action"
+  ],
+  "description": "Ethan Winters hunts his daughter through a nightmare village.",
+  "id": "fb-60",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Resident Evil 2 (2019)",
+  "released": "2019-01-25",
+  "genres": [
+   "Horror"
+  ],
+  "description": "Raccoon City's outbreak, remade in the RE Engine.",
+  "id": "fb-61",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Resident Evil 7: Biohazard",
+  "released": "2017-01-24",
+  "genres": [
+   "Horror"
+  ],
+  "description": "The Baker family estate in first-person dread.",
+  "id": "fb-62",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Silent Hill 2 (2024)",
+  "released": "2024-10-08",
+  "genres": [
+   "Horror"
+  ],
+  "description": "James Sunderland returns to the fog, remade.",
+  "id": "fb-63",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "The Callisto Protocol",
+  "released": "2022-12-02",
+  "genres": [
+   "Horror",
+   "Action"
+  ],
+  "description": "Survival horror in a Jupiter-moon prison.",
+  "id": "fb-64",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Dead Space (2023)",
+  "released": "2023-01-27",
+  "genres": [
+   "Horror",
+   "Action"
+  ],
+  "description": "Isaac Clarke reboards the Ishimura, rebuilt.",
+  "id": "fb-65",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Metal Gear Solid V: The Phantom Pain",
+  "released": "2015-09-01",
+  "genres": [
+   "Action",
+   "Stealth"
+  ],
+  "description": "Big Boss builds an army in open-world Afghanistan.",
+  "id": "fb-66",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Metal Gear Solid 4: Guns of the Patriots",
+  "released": "2008-06-12",
+  "genres": [
+   "Action",
+   "Stealth"
+  ],
+  "description": "Old Snake's final mission.",
+  "id": "fb-67",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Sly Cooper: Thieves in Time",
+  "released": "2013-02-05",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "The raccoon master thief heists through history.",
+  "id": "fb-68",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Jak and Daxter: The Precursor Legacy",
+  "released": "2001-12-03",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "The duo's eco-charged original adventure.",
+  "id": "fb-69",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Crash Bandicoot 4: It's About Time",
+  "released": "2020-10-02",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "Quantum masks and dimension-hopping mayhem.",
+  "id": "fb-70",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Crash Bandicoot N. Sane Trilogy",
+  "released": "2017-06-30",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "The original trilogy remastered.",
+  "id": "fb-71",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Spyro Reignited Trilogy",
+  "released": "2018-11-13",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "The purple dragon's classics reborn.",
+  "id": "fb-72",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Tekken 8",
+  "released": "2024-01-26",
+  "genres": [
+   "Fighting"
+  ],
+  "description": "The Mishima blood feud burns on.",
+  "id": "fb-73",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Tekken 7",
+  "released": "2017-06-02",
+  "genres": [
+   "Fighting"
+  ],
+  "description": "The end of the Heihachi-Kazuya saga.",
+  "id": "fb-74",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Street Fighter 6",
+  "released": "2023-06-02",
+  "genres": [
+   "Fighting"
+  ],
+  "description": "World Tour, Battle Hub, and a new generation of fighters.",
+  "id": "fb-75",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Mortal Kombat 11",
+  "released": "2019-04-23",
+  "genres": [
+   "Fighting"
+  ],
+  "description": "Time-bending fatalities with Kronika.",
+  "id": "fb-76",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Mortal Kombat 1",
+  "released": "2023-09-19",
+  "genres": [
+   "Fighting"
+  ],
+  "description": "Liu Kang's reborn timeline.",
+  "id": "fb-77",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Guilty Gear Strive",
+  "released": "2021-06-11",
+  "genres": [
+   "Fighting"
+  ],
+  "description": "Rock-opera anime fighting at its flashiest.",
+  "id": "fb-78",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "FC 25",
+  "released": "2024-09-27",
+  "genres": [
+   "Sports"
+  ],
+  "description": "Football's biggest sim, rebranded era.",
+  "id": "fb-79",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "FIFA 23",
+  "released": "2022-09-30",
+  "genres": [
+   "Sports"
+  ],
+  "description": "The final FIFA-branded entry.",
+  "id": "fb-80",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "NBA 2K25",
+  "released": "2024-09-06",
+  "genres": [
+   "Sports"
+  ],
+  "description": "Basketball's premier sim.",
+  "id": "fb-81",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "MLB The Show 24",
+  "released": "2024-03-19",
+  "genres": [
+   "Sports"
+  ],
+  "description": "Sony's baseball flagship.",
+  "id": "fb-82",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Rocket League",
+  "released": "2015-07-07",
+  "genres": [
+   "Sports",
+   "Racing"
+  ],
+  "description": "Rocket-powered cars playing soccer.",
+  "id": "fb-83",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Gravity Rush 2",
+  "released": "2017-01-18",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Kat bends gravity over the floating city of Jirga Para Lhao.",
+  "id": "fb-84",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Concrete Genie",
+  "released": "2019-10-08",
+  "genres": [
+   "Adventure"
+  ],
+  "description": "A bullied boy paints living murals across Denska.",
+  "id": "fb-85",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Dreams",
+  "released": "2020-02-14",
+  "genres": [
+   "Simulation"
+  ],
+  "description": "Media Molecule's make-anything game engine.",
+  "id": "fb-86",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Tearaway Unfolded",
+  "released": "2015-09-08",
+  "genres": [
+   "Platformer"
+  ],
+  "description": "A papercraft messenger delivers to you.",
+  "id": "fb-87",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Batman: Arkham Knight",
+  "released": "2015-06-23",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "The Dark Knight's Gotham finale with the Batmobile.",
+  "id": "fb-88",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Batman: Arkham City",
+  "released": "2011-10-18",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "An open-air prison ruled by Gotham's rogues.",
+  "id": "fb-89",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Middle-earth: Shadow of Mordor",
+  "released": "2014-09-30",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "The Nemesis system makes every orc a story.",
+  "id": "fb-90",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Assassin's Creed Valhalla",
+  "released": "2020-11-10",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Eivor raids and settles Dark Ages England.",
+  "id": "fb-91",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Assassin's Creed Odyssey",
+  "released": "2018-10-05",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "A misthios odyssey through ancient Greece.",
+  "id": "fb-92",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Cyberpunk 2077",
+  "released": "2020-12-10",
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "description": "V chases immortality through Night City.",
+  "id": "fb-93",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Baldur's Gate 3",
+  "released": "2023-08-03",
+  "genres": [
+   "RPG"
+  ],
+  "description": "A mind-flayer tadpole and total freedom in Faerun.",
+  "id": "fb-94",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Diablo IV",
+  "released": "2023-06-06",
+  "genres": [
+   "RPG",
+   "Action"
+  ],
+  "description": "Lilith returns to Sanctuary.",
+  "id": "fb-95",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Monster Hunter: World",
+  "released": "2018-01-26",
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "description": "Track and topple ecosystem-sized monsters.",
+  "id": "fb-96",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Sifu",
+  "released": "2022-02-08",
+  "genres": [
+   "Action",
+   "Fighting"
+  ],
+  "description": "A kung-fu revenge where every death ages you.",
+  "id": "fb-97",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "It Takes Two",
+  "released": "2021-03-26",
+  "genres": [
+   "Platformer",
+   "Adventure"
+  ],
+  "description": "A co-op odyssey through a fractured family.",
+  "id": "fb-98",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Helldivers 2",
+  "released": "2024-02-08",
+  "genres": [
+   "Shooter"
+  ],
+  "description": "Spread managed democracy, one orbital strike at a time.",
+  "id": "fb-99",
+  "rating": null,
+  "background_image": null
+ },
+ {
+  "name": "Ghost of Yotei",
+  "released": "2025-10-02",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "description": "Atsu's hunt across Ezo, the Ghost saga continues.",
+  "id": "fb-100",
+  "rating": null,
+  "background_image": null
+ }
+]
